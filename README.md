@@ -154,3 +154,10 @@ To test locally, press **F5** in VS Code to launch the Extension Development Hos
 ## License
 
 MIT
+
+## Created & Published By
+
+**Soumen Mandal**  
+[GitHub: Soumen1080](https://github.com/Soumen1080)
+
+Project repository: [https://github.com/Soumen1080/Cpp-padding-Optimizer](https://github.com/Soumen1080/Cpp-padding-Optimizer)
