@@ -1,0 +1,1 @@
+{"version":3,"file":"rewriter.d.ts","sourceRoot":"","sources":["../../src/formatter/rewriter.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,MAAM,MAAM,QAAQ,CAAC;AACjC,OAAO,EAAE,UAAU,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAElD;;;;;;;;;;GAUG;AACH,wBAAgB,aAAa,CACzB,QAAQ,EAAE,MAAM,CAAC,YAAY,EAC7B,UAAU,EAAE,UAAU,EACtB,cAAc,EAAE,UAAU,EAAE,GAC7B,MAAM,CAAC,aAAa,CAgBtB"}

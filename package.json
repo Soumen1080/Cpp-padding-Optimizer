@@ -1,0 +1,74 @@
+{
+  "name": "cpp-pad-optimizer",
+  "displayName": "C++ Padding Optimizer",
+  "description": "Analyzes C++ struct/class layouts in real time and suggests optimized member ordering to minimize memory padding waste.",
+  "version": "1.0.0",
+  "publisher": "cpp-pad-optimizer",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Formatters",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "c++",
+    "cpp",
+    "struct",
+    "padding",
+    "memory",
+    "optimization",
+    "layout"
+  ],
+  "activationEvents": [
+    "onLanguage:cpp"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cpp-pad-optimizer.optimizeFile",
+        "title": "Optimize All Structs in File",
+        "category": "C++ Pad Optimizer"
+      },
+      {
+        "command": "cpp-pad-optimizer.showReport",
+        "title": "Show Padding Report",
+        "category": "C++ Pad Optimizer"
+      }
+    ],
+    "configuration": {
+      "title": "C++ Padding Optimizer",
+      "properties": {
+        "cppPadOptimizer.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable or disable the C++ Padding Optimizer."
+        },
+        "cppPadOptimizer.minSavingsToWarn": {
+          "type": "number",
+          "default": 1,
+          "description": "Minimum bytes saved before showing a warning diagnostic."
+        },
+        "cppPadOptimizer.assumePointerSize": {
+          "type": "number",
+          "default": 8,
+          "description": "Assumed pointer size in bytes (default 8 for 64-bit systems)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0",
+    "@vscode/vsce": "^2.22.0"
+  }
+}

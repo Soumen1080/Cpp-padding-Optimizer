@@ -1,0 +1,1 @@
+{"version":3,"file":"hoverProvider.d.ts","sourceRoot":"","sources":["../../src/providers/hoverProvider.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,MAAM,MAAM,QAAQ,CAAC;AAIjC;;;GAGG;AACH,qBAAa,oBAAqB,YAAW,MAAM,CAAC,aAAa;IAC7D,YAAY,CACR,QAAQ,EAAE,MAAM,CAAC,YAAY,EAC7B,QAAQ,EAAE,MAAM,CAAC,QAAQ,EACzB,MAAM,EAAE,MAAM,CAAC,iBAAiB,GACjC,MAAM,CAAC,KAAK,GAAG,SAAS;CAgC9B"}
